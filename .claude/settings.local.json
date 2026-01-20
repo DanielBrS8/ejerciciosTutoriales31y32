@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(npx expo install react-native-paper)",
+      "Bash(npx expo install expo-av)",
+      "Bash(npx expo install:*)"
+    ]
+  }
+}
